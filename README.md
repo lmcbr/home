@@ -1,8 +1,8 @@
 
-  <img src="https://skillicons.dev/icons?i=aws,python,linux,git,github" />
+  <img src="https://skillicons.dev/icons?i=aws,python,linux,git,github,databricks" />
 </p>
 
-**Big Data:** Apache Spark, Hadoop, Hive, HBase
+**Big Data:** Apache Spark, Hadoop, Hive, HBase, Databricks
 
 **AWS:** S3, Glue, EMR, Lambda, IAM, Step Functions
 
