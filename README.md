@@ -19,7 +19,7 @@
 ### 📂 Projetos
 
 - Projetos de Engenharia de Dados
-- Pipelines ETL com AWS Glue
+- Pipelines ETL com AWS Glue e Databricks
 - Processamento de dados com PySpark
 - Integração de dados utilizando AWS
 
